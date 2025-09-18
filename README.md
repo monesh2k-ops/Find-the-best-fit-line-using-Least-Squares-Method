@@ -18,6 +18,10 @@ To implement univariate Linear Regression to fit a straight line using least squ
 
 ## Program:
 ```
+Program to implement univariate Linear Regression to fit a straight line using least squares.
+Developed by: s.monesh 
+RegisterNumber: 25016809 
+
 import numpy as np 
 import matplotlib.pyplot as plt
 
@@ -43,12 +47,12 @@ plt.scatter(x,y)
 plt.plot(x,y_predicted,color='red')
 plt.show
 
-<img width="1050" height="700" alt="image" src="https://github.com/user-attachments/assets/efcb59d4-c5d7-4592-9b32-4f2133a3aeec" />
 
 ```
 
 ## Output:
-![best fit line](sam.png)
+<img width="1098" height="730" alt="{500CAFD1-4111-4158-B313-93249765BD26}" src="https://github.com/user-attachments/assets/72fafa81-d197-4360-8273-acbb57795fd9" />
+
 
 
 ## Result:
